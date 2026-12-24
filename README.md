@@ -1,16 +1,22 @@
 <p align="center">
-  <img src=".github/readme/banner.png" alt="MusicLoy: a light YouTube Music player for Linux, Windows and Android" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset=".github/readme/banner-light.png">
+    <img src=".github/readme/banner.png" alt="MusicLoy: a light YouTube Music player for Linux, Windows and Android" width="100%">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Kishalay15/yt-music-client-releases/releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/Kishalay15/yt-music-client-releases?style=flat-square&label=latest&labelColor=0E0D13&color=FCE34A"></a>
-  <img alt="Linux" src="https://img.shields.io/badge/linux-.deb%20%C2%B7%20AppImage-FF7A00?style=flat-square&labelColor=0E0D13">
-  <img alt="Windows" src="https://img.shields.io/badge/windows-installer%20%C2%B7%20zip-FF7A00?style=flat-square&labelColor=0E0D13">
-  <img alt="Android" src="https://img.shields.io/badge/android-8%2B-FF7A00?style=flat-square&labelColor=0E0D13">
+  <a href="https://github.com/Kishalay15/yt-music-client-releases/releases/latest"><picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/v/release/Kishalay15/yt-music-client-releases?style=flat-square&label=latest&labelColor=EFECE4&color=7A5E00"><img alt="Latest version" src="https://img.shields.io/github/v/release/Kishalay15/yt-music-client-releases?style=flat-square&label=latest&labelColor=0E0D13&color=FCE34A"></picture></a>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/linux-.deb%20%C2%B7%20AppImage-A84300?style=flat-square&labelColor=EFECE4"><img alt="Linux" src="https://img.shields.io/badge/linux-.deb%20%C2%B7%20AppImage-FF7A00?style=flat-square&labelColor=0E0D13"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/windows-installer%20%C2%B7%20zip-A84300?style=flat-square&labelColor=EFECE4"><img alt="Windows" src="https://img.shields.io/badge/windows-installer%20%C2%B7%20zip-FF7A00?style=flat-square&labelColor=0E0D13"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/android-8%2B-A84300?style=flat-square&labelColor=EFECE4"><img alt="Android" src="https://img.shields.io/badge/android-8%2B-FF7A00?style=flat-square&labelColor=0E0D13"></picture>
 </p>
 
 <p align="center">
-  <img src=".github/readme/dialog.png" alt="Songs start in about half a second. About 60 to 100 MB of memory while playing. Lyrics, radio, sleep timer, mini player." width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset=".github/readme/dialog-light.png">
+    <img src=".github/readme/dialog.png" alt="Songs start in about half a second. About 60 to 100 MB of memory while playing. Lyrics, radio, sleep timer, mini player." width="100%">
+  </picture>
 </p>
 
 MusicLoy plays your YouTube Music library, playlists and radio without a browser
@@ -20,7 +26,10 @@ under 100 MB on Windows and Android, so it can keep playing while you work or ga
 Sign in with your own YouTube account and everything you've saved is there.
 
 <p align="center">
-  <img src=".github/readme/choose.png" alt="Get MusicLoy?" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset=".github/readme/choose-light.png">
+    <img src=".github/readme/choose.png" alt="Get MusicLoy?" width="100%">
+  </picture>
 </p>
 
 | Your computer | Download | Size |
@@ -150,5 +159,8 @@ On Windows, compare the `.sha256` file's text with the output of
 - Older versions are listed under [Releases](https://github.com/Kishalay15/yt-music-client-releases/releases).
 
 <p align="center">
-  <img src=".github/readme/heart.png" alt="" width="36">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset=".github/readme/heart-light.png">
+    <img src=".github/readme/heart.png" alt="" width="36">
+  </picture>
 </p>
